@@ -17,7 +17,7 @@ image:
 
 First off, don't forget to [sign up for news about the upcoming (May 2024) 11ty conference](https://conf.11ty.dev/). See that button at the tippy-top of every page of this site? That takes you there too.
 
-Next up, we've added to new categories to the Bundle. As I've been scouring the planet for 11ty blog posts, I noticed two things. One is that many bloggers want to know how to make drafts of their posts that don't get published until deemed ready by their author. Well, now there's [a category for that](/categories/drafts/). And we've all had our struggles with getting our RSS feeds just so. So, now there's [a category for that](/categories/rss/) too. As part of getting your RSS feed going, I'd encourage you to take advantage of the [W3C's feed validator](https://validator.w3.org/feed/).
+Next up, we've added two new categories to the Bundle. As I've been scouring the planet for 11ty blog posts, I noticed two things. One is that many bloggers want to know how to make drafts of their posts that don't get published until deemed ready by their author. Well, now there's [a category for that](/categories/drafts/). And we've all had our struggles with getting our RSS feeds just so. So, now there's [a category for that](/categories/rss/) too. As part of getting your RSS feed going, I'd encourage you to take advantage of the [W3C's feed validator](https://validator.w3.org/feed/).
 
 Earlier today, the next [Eleventy Meetup](https://11tymeetup.dev/) was been announced. It will be held on February 20th at 10am CST. The site has a cool "convert to local" time link to help you figure out when that is for you. The two speakers on tap are:
 
