@@ -194,9 +194,17 @@ Cache stored in `.cache/` directory (gitignored).
 
 Optional short audio commentary from Bob on a bundle issue. Spec: `docs/superpowers/voice-notes-for-blog-posts.md`.
 
-- **Presence:** an issue has a voice note when `public/audio/{fileSlug}.mp3` exists (e.g. `11ty-bundle-97.mp3`). No front matter. Passed through to `/audio/`.
-- **Data:** `content/_data/voicenotes.js` → `{ [fileSlug]: { src, duration, seconds } }`; `src` carries a `?v=` mtime tag for cache busting, `duration` is `m:ss` read with `music-metadata`. Helpers live in `content/_config/voicenotes.js` (not `_data`: Eleventy uses a data module's whole namespace instead of its default export when it has named exports). Tests: `npm test`.
-- **Markup:** `partials/voice-note.njk` (post page, above the `---` before "A note from Bob": label, then icon, duration and elapsed time; native `<audio controls>` as the no-JS fallback) and `partials/voice-note-marker.njk` (blog index and homepage latest issue; a link to `#voice-note` without JS, with the duration beside it and the elapsed time to its right while playing).
+- **Presence:** an issue has a voice note when `public/audio/{fileSlug}.mp3` exists (e.g. `11ty-bundle-98.mp3`). No front matter. Passed through to `/audio/`. The blog index and homepage markers appear automatically; the post-page control needs the include below.
+- **Post page placement:** the layout does not add the control. Each issue that has a recording includes it in its markdown, right after the "A note from Bob" paragraph (before its closing `---`):
+
+  ```njk
+  {% set voiceNote = voicenotes[page.fileSlug] %}
+  {% if voiceNote %}{% include "partials/voice-note.njk" %}{% endif %}
+  ```
+
+  The `if` makes the include harmless when the MP3 is missing.
+- **Data:** `content/_data/voicenotes.js` → `{ [fileSlug]: { src, duration, seconds } }`; `src` carries a `?v=` mtime tag for cache busting, `duration` is `m:ss` read with `music-metadata`. Helpers live in `content/_config/voicenotes.js` (not `_data`: Eleventy uses a data module's whole namespace instead of its default export when it has named exports). Tests: `npm test`, which uses a silent fixture (`test/fixtures/sample.mp3`), not real recordings.
+- **Markup:** `partials/voice-note.njk` (post page, via the include above: label, then icon, duration and elapsed time; native `<audio controls>` as the no-JS fallback) and `partials/voice-note-marker.njk` (blog index and homepage latest issue; a link to `#voice-note` without JS, with the duration beside it and the elapsed time to its right while playing).
 - **Behaviour:** `public/js/voice-note.js` (global JS bundle) swaps in play/pause buttons, loads audio only on play, and plays one note at a time. Styles in `public/css/voice-note.css` (global CSS bundle).
 - **Dev server:** restart it after adding an MP3. Edits to files in `public/js` or `public/css` also need a restart before the bundles pick them up.
 
