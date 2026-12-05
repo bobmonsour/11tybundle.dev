@@ -1,0 +1,4 @@
+{#- Headphones marker next to an issue title. Expects `post` and `voiceNote` = voicenotes[post.page.fileSlug].
+    Without JS it links to the control on the post page; voice-note.js turns it into a play/pause button.
+    The duration always shows; the elapsed time appears to its right while playing. -#}
+<span class="voice-note-inline" data-pagefind-ignore="all"><a class="voice-note-marker" href="{{ post.url }}#voice-note" data-voice-src="{{ voiceNote.src }}" aria-label="Listen to commentary from Bob ({{ voiceNote.duration }})"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" eleventy:ignore><use href="#icon-headphones"></use></svg></a> <span class="voice-note__duration">{{ voiceNote.duration }}</span><span class="voice-note__elapsed"></span></span>

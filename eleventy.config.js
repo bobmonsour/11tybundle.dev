@@ -14,6 +14,7 @@ import pluginRSS from "@11ty/eleventy-plugin-rss";
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "./public/fonts/": "/fonts/",
+    "./public/audio/": "/audio/",
     "./public/css/feed.xsl": "/",
     "./public/js/theme.js": "/js/theme.js",
     "./public/js/pretty-atom-feed.js": "/js/pretty-atom-feed.js",

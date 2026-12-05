@@ -15,7 +15,8 @@
     "perf": "DEBUG=Eleventy:Benchmark* npx @11ty/eleventy",
     "perf:file": "npm run perf > perf-output.txt 2>&1",
     "latest": "cross-env USE_LATEST_DATA=true npm run clean && npx @11ty/eleventy --serve",
-    "clean": "rimraf ./_site/css/"
+    "clean": "rimraf ./_site/css/",
+    "test": "node --test \"test/*.test.js\""
   },
   "engines": {
     "node": "^22.0.0"
@@ -40,6 +41,7 @@
     "dotenv": "^16.0.3",
     "eleventy-plugin-uncharted": "^1.0.0-beta.1",
     "luxon": "^3.7.2",
+    "music-metadata": "^13.0.5",
     "pagefind": "^1.5.2",
     "rimraf": "^6.0.1",
     "terser": "^5.44.1",

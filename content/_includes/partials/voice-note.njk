@@ -1,0 +1,14 @@
+{#- Voice note control for a bundle issue. Expects `voiceNote` = voicenotes[page.fileSlug].
+    Without JS the native <audio controls> is the fallback; voice-note.js swaps in the custom button.
+    The duration always shows; the elapsed time appears to its right while playing. -#}
+<div class="voice-note" id="voice-note" data-voice-note data-pagefind-ignore="all">
+  <span class="voice-note__label">Listen to additional commentary from Bob</span>
+  <span class="voice-note-inline">
+    <button type="button" class="voice-note__button" aria-label="Play commentary from Bob" hidden>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" eleventy:ignore><use href="#icon-headphones"></use></svg>
+    </button>
+    <span class="voice-note__duration">{{ voiceNote.duration }}</span>
+    <span class="voice-note__elapsed"></span>
+  </span>
+  <audio src="{{ voiceNote.src }}" preload="none" controls></audio>
+</div>

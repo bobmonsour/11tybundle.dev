@@ -1,0 +1,89 @@
+/* Voice notes: post-page control and headphones markers (blog index, homepage). */
+
+.voice-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2xs) var(--space-xs);
+  margin-block-start: var(--space-s);
+
+  audio {
+    width: 100%;
+  }
+}
+
+/* :is(a, button) lifts specificity above global.css's button:not(.lyt-playbtn). */
+:is(a, button).voice-note__button,
+:is(a, button).voice-note-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+  vertical-align: middle;
+
+  /* global.css adds left padding to buttons ending in an svg; that pushed
+     the icon off centre. */
+  &:has(svg:last-child) {
+    padding: 0;
+  }
+
+  svg {
+    display: block;
+    color: inherit;
+  }
+
+  &:hover {
+    color: inherit;
+    background: none;
+    opacity: 0.7;
+  }
+}
+
+button.voice-note__button {
+  /* The display rule above would otherwise override [hidden], showing a dead
+     button to no-JS visitors alongside the native player. */
+  &[hidden] {
+    display: none;
+  }
+}
+
+/* Icon, duration and elapsed time, grouped with tight spacing on all three pages. */
+.voice-note-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  margin-inline-start: var(--space-3xs);
+  vertical-align: middle;
+}
+
+.voice-note__label {
+  font-family: var(--font-display-bold);
+}
+
+/* Duration and elapsed time, in all three places: same font as issue dates
+   (body font). Set explicitly because on the blog index they sit inside the
+   title heading. */
+:is(.voice-note, .voice-note-inline) :is(.voice-note__duration, .voice-note__elapsed) {
+  font-family: var(--font-display-regular);
+  font-size: var(--step--1);
+  font-weight: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.voice-note__elapsed {
+  /* Separator from the duration; empty alt text keeps screen readers quiet. */
+  &::before {
+    content: "·" / "";
+    margin-inline-end: var(--space-3xs);
+  }
+
+  &:empty {
+    display: none;
+  }
+}

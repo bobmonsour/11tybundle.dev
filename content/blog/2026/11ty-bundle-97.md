@@ -14,6 +14,9 @@ tags:
 
 It's been a minute. And while there are just a few new blog posts in this issue, there are a bunch of new releases, and a ton of new sites.
 
+{% set voiceNote = voicenotes[page.fileSlug] %}
+{% if voiceNote %}{% include "partials/voice-note.njk" %}{% endif %}
+
 ---
 
 ## Highlights

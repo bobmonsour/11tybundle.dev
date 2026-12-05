@@ -51,6 +51,7 @@ Requires a `GITHUB_TOKEN` in `.env` for Octokit (fetching starter repo metadata 
 │   │   ├── showcasedata.js    # Filters showcase JSON from sibling repo
 │   │   ├── cacheconfig.js     # Cache duration and timeout settings
 │   │   ├── site.js            # Global site metadata
+│   │   ├── voicenotes.js      # Voice note MP3s in public/audio (duration, src)
 │   │   ├── pfweights.js       # Pagefind search result weights
 │   │   └── linkstodocs.json   # Category-to-11ty-docs mapping
 │   ├── _includes/partials/    # 12 Nunjucks component partials
@@ -188,6 +189,16 @@ Cache stored in `.cache/` directory (gitignored).
 - **social-posting/** — The Socially Bundled Flask app at `~/Dropbox/Docs/Sites/social-posting/`. The editorial interface for managing the bundle: bundle-entry editor, social cross-posting, and database management. It generates `bundledb.json`, `showcase-data.json`, `insightsdata.json`, `issuerecords.json`, the latest-issue filtered data files, the chart CSVs, screenshots (`content/screenshots/`), and og-images (`content/og-images/`). It also drives the Run Latest and Deploy workflows for this site, and auto-commits/pushes `11tybundledb` after successful builds.
 - **dbtools/** (`~/Dropbox/Docs/Sites/11tybundle/dbtools/`) — Legacy Node.js tooling; no longer used at runtime. Kept as a reference codebase for behavior the Flask app ports from.
 - **Data flow:** Socially Bundled → 11tybundledb (and `content/og-images/`, `content/screenshots/`) → 11tybundle.dev build → Cloudflare Pages.
+
+## Voice Notes
+
+Optional short audio commentary from Bob on a bundle issue. Spec: `docs/superpowers/voice-notes-for-blog-posts.md`.
+
+- **Presence:** an issue has a voice note when `public/audio/{fileSlug}.mp3` exists (e.g. `11ty-bundle-97.mp3`). No front matter. Passed through to `/audio/`.
+- **Data:** `content/_data/voicenotes.js` → `{ [fileSlug]: { src, duration, seconds } }`; `src` carries a `?v=` mtime tag for cache busting, `duration` is `m:ss` read with `music-metadata`. Helpers live in `content/_config/voicenotes.js` (not `_data`: Eleventy uses a data module's whole namespace instead of its default export when it has named exports). Tests: `npm test`.
+- **Markup:** `partials/voice-note.njk` (post page, above the `---` before "A note from Bob": label, then icon, duration and elapsed time; native `<audio controls>` as the no-JS fallback) and `partials/voice-note-marker.njk` (blog index and homepage latest issue; a link to `#voice-note` without JS, with the duration beside it and the elapsed time to its right while playing).
+- **Behaviour:** `public/js/voice-note.js` (global JS bundle) swaps in play/pause buttons, loads audio only on play, and plays one note at a time. Styles in `public/css/voice-note.css` (global CSS bundle).
+- **Dev server:** restart it after adding an MP3. Edits to files in `public/js` or `public/css` also need a restart before the bundles pick them up.
 
 ## Insights Page
 
