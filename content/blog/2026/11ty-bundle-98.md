@@ -1,7 +1,7 @@
 ---
 bundleIssue: 98
 eleventyComputed:
-  title: "Build time go down, Using Standard.site, Exploring Git-based CMS options, From Pico to Blades, Bye-bye Browsersync, It's not snowing, it's icon-ing, Good guides, A good night for Eleventy"
+  title: "Build time go down, Using Standard.site, Exploring Git-based CMS options, From Pico to Blades, A new Baseline, Bye-bye Browsersync, It's not snowing, it's icon-ing, Good guides, A good night for Eleventy"
   description: "11ty Bundle Issue {{ bundleIssue }}"
 date: 2026-12-08
 tags:
@@ -35,6 +35,8 @@ A few things outside of the posts:
 **Is it valid?** I came across [this set of validator tools](https://aarrange.com/xml-validator) recently and it looks quite useful, whether you want to validate your RSS feed, and HTML page, or even a JSON schema.
 
 **From Pico to Blades.** With the recent announcement that the Pico CSS framework will no longer be maintained, a direct fork has emerged under the name [Blades CSS](https://blades.dev/), continuing the lightweight and minimalistic approach of Pico. It is from this GitHub owner, named [Sveti Foundation](https://github.com/open-sveti), home of a couple of solid BuildAwesome/11ty starters.
+
+**A new Baseline.** There's an update to [Eleventy Baseline: a build framework for Eleventy](https://www.eleventy-baseline.dev/), providing a structured starting point for Eleventy projects with sensible defaults and best practices. Built by Cris, from [A Pleasant View](https://www.apleasantview.com/), one of our moderators on the [11ty Discord server](https://www.11ty.dev/blog/discord/).
 
 **Bye-bye Browsersync.** [In other news](https://www.11ty.dev/docs/server-browsersync/): _"The @11ty/eleventy-server-browsersync plugin is deprecated. Consider using the built-in Eleventy server or alternative development server solutions for live reloading and local development."_
 
