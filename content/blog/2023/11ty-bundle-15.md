@@ -14,7 +14,9 @@ I've added [giscus](https://giscus.app/) commenting to these blog posts. So if y
 
 _[UPDATE: 11-01-2023]: I have removed the giscus comments on the blog posts. Since adding them back in August, I have received one single comment (thanks Bryce) on any of the blog posts. In the interest of less javascript, they are hereby vanquished._
 
-I've also added [Fathom Analytics](https://usefathom.com/ref/ANNPIR) to the site (heads up, that's a referral link that I could potentially benefit from). Hat tip to [Simon Cox](/authors/simon-cox/) for the recommendation. I had previously enabled Netlify analytics (for $9/mo...per site) to see how the site was doing. Since moving to Fathom, and digging a little deeper into Netlify analytics, it seems that the Netlify numbers were dramatically overstating actual user visits. I'll write up my findings in a future post. But for now, I'm happy with Fathom. While it's $14/mo, I can add it to up to 50 sites...I've already put it on 5 of my sites. And they have a pretty cool "all sites" dashboard view.
+I've also added Fathom Analytics to the site. Hat tip to [Simon Cox](/authors/simon-cox/) for the recommendation. I had previously enabled Netlify analytics (for $9/mo...per site) to see how the site was doing. Since moving to Fathom, and digging a little deeper into Netlify analytics, it seems that the Netlify numbers were dramatically overstating actual user visits. I'll write up my findings in a future post. But for now, I'm happy with Fathom. While it's $14/mo, I can add it to up to 50 sites...I've already put it on 5 of my sites. And they have a pretty cool "all sites" dashboard view.
+
+_[UPDATE: 12-10-2026]: I have removed Fathom Analytics from the site._
 
 And last, but far from least, the next [Eleventy Meetup is scheduled for August 17th](https://11tymeetup.dev/events/ep-15-intelligent-indexing-and-now-pages/). The two talks will cover Intelligent Indexing using the [Pagefind search library](https://pagefind.app/), and How Raymond Camden built [his Now page](https://www.raymondcamden.com/now/).
 
