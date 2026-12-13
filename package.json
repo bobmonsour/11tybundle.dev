@@ -34,7 +34,7 @@
     "@11ty/eleventy-img": "^7.0.0",
     "@11ty/eleventy-plugin-directory-output": "^1.0.1",
     "@11ty/eleventy-plugin-rss": "^1.2.0",
-    "@11ty/eleventy-plugin-syntaxhighlight": "^4.1.0",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@octokit/rest": "^21.0.2",
     "@sindresorhus/slugify": "^3.0.0",
     "cross-env": "^7.0.3",
