@@ -1,7 +1,7 @@
 ---
 bundleIssue: 88
 eleventyComputed:
-  title: "The final canary, Sharing is caring, The sky is blue, Possum-ania, Pages to workers, Now charted, Careful with those blades, Got comments"
+  title: "The final canary, Sharing is caring, The sky is blue, Possum-ania, Pages to workers, Now charted, Got comments"
   description: "11ty Bundle Issue {{ bundleIssue }}"
 date: 2026-04-10
 tags:
@@ -16,7 +16,7 @@ What a world! These are crazy times, and I am writing this to be distracted from
 
 Also, I'm giving a talk at [North Bay Python](https://northbaypython.org/) on April 25th. Check out the list of speakers at this 2-day event in Petaluma, CA. The title of my talk (seems to be the longest title in the bunch) is: _While I've changed gears every 4-5 years, in retirement, I've managed to find my web development tribe_. The talk will be recorded and I'll share it once it's available.
 
-Oh, and there's a new category: [Liquid](/categories/liquid/). Hat tip to [Anton Staroverov](https://any.digital/), who goes by _anydigital_, for the suggestion.
+Oh, and there's a new category: [Liquid](/categories/liquid/). Hat tip to [Digiwiki](https://digi.wiki/), who goes by _digiwiki_, for the suggestion.
 
 ---
 
@@ -33,8 +33,6 @@ Oh, and there's a new category: [Liquid](/categories/liquid/). Hat tip to [Anton
 **Pages to workers.** [Rick Cogley](https://cogley.jp) gives us [Cloudflare Pages vs Workers in 2026: Migration Guide](https://cogley.jp/articles/cloudflare-pages-to-workers-migration). I still have a few sites on Netlify that I want to migrate. This might be the ticket. That said, I've been using Cloudflare Workers for several new sites and using Wrangler to push them to production rather than triggering builds via GitHub pushes. I need to write that up and share it with you all.
 
 **Now charted.** [Sean Lunsford](https://seanlunsford.com) shared [Charting New Territory](https://seanlunsford.com/2026/uncharted/), where he releases version 1.0 of Uncharted, an Eleventy plugin that generates static HTML and CSS charts from various data sources without requiring client-side JavaScript. This is what I use for the charts on the [insights page](/insights/) if this site.
-
-**Careful with those blades.** [Anton Staroverov](https://any.digital/) brings us [Eleventy blades](https://blades.ninja/build-awesome-11ty/), with a variety of tools to add to your Eleventy toolkit.
 
 **Got comments.** [EchoThread](https://echothread.io/), in beta, brings comments to static sites. I just came across their [guide for adding comments to an Eleventy site](https://echothread.io/docs/guides/eleventy). It looks pretty interesting. Note: According to their FAQ, _"EchoThread is completely free during the beta period...Pricing for post-beta plans will be announced later."_
 
