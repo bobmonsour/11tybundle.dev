@@ -1,3 +1,5 @@
+import { toSocialUrl } from "./tosocialhandle.js";
+
 // get the web icon HTML for an aothor's web origin
 const getWebIcon = (author) => {
   // console.log("Getting web icon for origin:", origin);
@@ -31,7 +33,7 @@ export function getSocialIcons(author) {
     "linkedin",
   ];
   socialPlatforms.forEach((platform) => {
-    const platformLink = socialLinks[platform];
+    const platformLink = toSocialUrl(socialLinks[platform], platform);
     // console.log(
     //   `Checking ${platform}: "${platformLink}" (length: ${platformLink?.length})`
     // );
