@@ -1,5 +1,6 @@
 ---
 layout: "prose.njk"
+permalink: "/about/"
 ---
 
 # About the 11ty Bundle

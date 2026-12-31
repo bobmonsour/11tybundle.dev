@@ -29,11 +29,11 @@
   },
   "license": "ISC",
   "devDependencies": {
-    "@11ty/eleventy": "4.0.0-alpha.7",
+    "@11ty/eleventy": "^4.0.0-alpha.13",
     "@11ty/eleventy-fetch": "^5.1.1",
     "@11ty/eleventy-img": "^7.0.0",
     "@11ty/eleventy-plugin-directory-output": "^1.0.1",
-    "@11ty/eleventy-plugin-rss": "^1.2.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@octokit/rest": "^21.0.2",
     "@sindresorhus/slugify": "^3.0.0",
@@ -45,6 +45,11 @@
     "pagefind": "^1.5.2",
     "rimraf": "^6.0.1",
     "terser": "^5.44.1",
-    "wrangler": "^4.53.0"
+    "wrangler": "^4.177.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "ws": "^8.23.4"
+    }
   }
 }
