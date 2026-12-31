@@ -2,7 +2,8 @@ import { DateTime } from "luxon";
 
 // Format the date of blog posts for the site
 export const formatPostDate = (date) => {
-  return DateTime.fromJSDate(date, { zone: "utc" }).toLocaleString(
+  const jsDate = date instanceof Date ? date : new Date(date);
+  return DateTime.fromJSDate(jsDate, { zone: "utc" }).toLocaleString(
     DateTime.DATE_MED,
   );
 };
